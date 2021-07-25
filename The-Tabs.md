@@ -66,5 +66,13 @@ I have added a guideline especially for XFCE. (Make-Me-XFCE)
 Tasksel basically does most of the work.
 ****
 ![](https://github.com/actionschnitzel/tingsandstuff/blob/main/pigro%20neu/tuning.png    )    
+I have to admit, I was lazy programming. If you are using the Tuning Berrys,     you should check beforehand whether there is a space between the equals of your previous tuning settings.
+    
+example    
+Valid: (arm_freq = over9000)    
+No Valid: (arm_freq = over9000)    
+    
+* Note that over9000 is a DBZ reference ;-) Never overclock to 9000 ... NEVER
+****
 ![](https://github.com/actionschnitzel/tingsandstuff/blob/main/pigro%20neu/Links.png    )    
 ![](https://github.com/actionschnitzel/tingsandstuff/blob/main/pigro%20neu/Holy%20Grail.png    )     

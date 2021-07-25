@@ -1,9 +1,9 @@
 ####
 
 ![](https://github.com/actionschnitzel/tingsandstuff/blob/main/pigro%20neu/home.png)    
-Die "START"  Tab beinhaltet wichtige informartionen. ... Like my real NAME :-D 
+The "START" tab contains important information. ... Like my real NAME :-D
 
-Der wichtigste Knopf ist " READ FIRST" wenn ich ein neues Update pushe kommen hier auch neue Infos z.B. work arounds für bugs die ich nicht sofort lösen kann.
+The most important button is "READ FIRST" when I push a new update there is also new information, e.g. work arounds for bugs that I cannot solve immediately.
 ****
 ![](https://github.com/actionschnitzel/tingsandstuff/blob/main/pigro%20neu/update.png)    
 Updater:

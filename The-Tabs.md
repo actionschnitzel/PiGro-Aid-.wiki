@@ -74,6 +74,12 @@ I think everything is well structured and in an understandable way.
 I have added a guideline especially for XFCE. (Make-Me-XFCE)
 
 Tasksel basically does most of the work.
+
+The suggestions are again stuff that I use. I think Twister OS does a good job when it comes to desktop themes. So I don't have to try to reinvent the wheel.
+
+If you want to make an iOS out of vanilla raspi OS you have to handle so many dependencies ... that it is faster to install Twister.
+
+With the Look tab, I just want to fully expand your options.
 ****
 # Tuning:    
 ![](https://github.com/actionschnitzel/tingsandstuff/blob/main/pigro%20neu/tuning.png    )    
@@ -84,6 +90,11 @@ Valid: (arm_freq = over9000)
 No Valid: (arm_freq = over9000)    
     
 * Note that over9000 is a DBZ reference ;-) Never overclock to 9000 ... NEVER
+
+Zram:
+This creates a compressing block device right in the computer's memory. However, zRam is only used when the main memory is full: the kernel first uses the entire available RAM, then it tries to compress parts of it into zRam. In this way, more data can be kept in memory. In practice, this means that the system does not have to move to a slower hard drive so quickly, but the price is a slightly higher processor load.
+
+64 bit mode adds the 64 bit kernel to your system. You can see how it works on the button ;-) Important !!!!! Kernel means KERNEL not distro. You will need to run a separate apt update / upgrade. 64 bit apps can only be installed in the 64 bit container. You will also have to install a few things, e.g. you have to install cmake additionally, even if it is already installed under 32 bit. And ..... yeeeees Box64 you have to install over the 64 container.
 ****
 # Links:    
 ![](https://github.com/actionschnitzel/tingsandstuff/blob/main/pigro%20neu/Links.png    )     

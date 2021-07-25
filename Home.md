@@ -3,7 +3,16 @@
 ## Index
 1. [What is Pigro](https://github.com/actionschnitzel/PiGro-Aid-/wiki/What-is-PiGro)
 2. [How to use](https://github.com/actionschnitzel/PiGro-Aid-/wiki/How-to-use)
-3. [The Tabs](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)
+3. The Tabs    
+       [Start](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+       [Updater](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+       [System](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+       [Installer](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+       [Look](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+       [Tuning](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+       [Links](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+       [Holy Grail](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+
 4. [History](https://github.com/actionschnitzel/PiGro-Aid-/wiki/History)
 
 

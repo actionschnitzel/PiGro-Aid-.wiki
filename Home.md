@@ -7,7 +7,7 @@
        [Start](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Start)    
        [Updater](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Updater)    
        [System](https://github.com/actionschnitzel/PiGro-Aid-/wiki/System)    
-       [Installer](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+       [Installer](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Installer)    
        [Look](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Look)    
        [Tuning](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Tuning)    
        [Links](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Links)    

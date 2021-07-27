@@ -4,14 +4,14 @@
 1. [What is Pigro](https://github.com/actionschnitzel/PiGro-Aid-/wiki/What-is-PiGro)
 2. [How to use](https://github.com/actionschnitzel/PiGro-Aid-/wiki/How-to-use)
 3. The Tabs    
-       [Start](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
-       [Updater](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
-       [System](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+       [Start](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Start)    
+       [Updater](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Updater)    
+       [System](https://github.com/actionschnitzel/PiGro-Aid-/wiki/System)    
        [Installer](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
-       [Look](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
-       [Tuning](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
-       [Links](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
-       [Holy Grail](https://github.com/actionschnitzel/PiGro-Aid-/wiki/The-Tabs)    
+       [Look](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Look)    
+       [Tuning](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Tuning)    
+       [Links](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Links)    
+       [Holy Grail](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Holy-Grail)    
 
 4. [History](https://github.com/actionschnitzel/PiGro-Aid-/wiki/History)
 

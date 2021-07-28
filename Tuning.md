@@ -3,7 +3,7 @@ I have to admit, I was lazy programming. If you are using the Tuning Berrys,    
     
 example    
 Valid: (arm_freq = over9000)    
-No Valid: (arm_freq = over9000)    
+No Valid: (arm_freq=over9000)    
     
 * Note that over9000 is a DBZ reference ;-) Never overclock to 9000 ... NEVER
 

@@ -14,11 +14,14 @@
        [Holy Grail](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Holy-Grail)    
 
 4. [History](https://github.com/actionschnitzel/PiGro-Aid-/wiki/History)
-
-
+    
 5. Pig-Grow (next update)
 Piggy-Pig-Grow helps you if you got a question    
-![GUI](https://github.com/actionschnitzel/tingsandstuff/blob/main/Bildschirmfoto_2021-07-25_14-32-37.png)
+
+6. Uninstall
+   cd Pigro-Aid-/scripts/
+   sudo ./uninstall.sh    
+      ##### Note: Use this method if you cloned directly from the repository.    On pi-apps use "UNINSTALL" button.    Only PiGro and its menu entry are deleted. PiGro uses many python modules that RaspiOS / TwisterOS also uses. Otherwise errors would occur.
 
 ****
 

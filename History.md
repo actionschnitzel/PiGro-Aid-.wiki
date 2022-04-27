@@ -1,4 +1,4 @@
-## v8 (erly 2022)  
+## v8 (early 2022)  
 <img src="https://github.com/actionschnitzel/tingsandstuff/blob/main/pigro_pix/welcome.png" width="200">
 
 ## v5 (mid 2021)                                                                          

@@ -1,7 +1,7 @@
 ## Changes Version 9.0.1
 
 
-- Fixed compiz & Gnome-pie indtaller
+- Fixed compiz & Gnome-pie installer
 - Better access to ppa settings
 - Link Tab code improvement
 

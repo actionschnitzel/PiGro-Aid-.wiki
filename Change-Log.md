@@ -44,3 +44,54 @@
      
 #### Removed: 
 - Backgrounds, Pi-Cam Tab
+
+
+## Changes Version 8.5.3
+
+- Cancel button on APT Fast Installer
+- Throbber color >#333333
+- ADDED: linuxcommandlibrary.com to LINKS
+
+
+## Changes Version 8.5.2
+
+- Added: Process Viewer / Killer
+- Changed: Slight design changes
+
+
+## Changes Version 8.5.1
+
+- ADDED: More [ask: yes/no/cancel popups] for critikal options
+- ADDED: Disk space usage on Welcome tab
+- ADDED: Autostart tab
+- ADDED: Change Wallpaper for PIXEL Desktop
+- CHANGED: straighter visual appearance
+- CHANGED: .list,.conf files moved to ~/.pigro
+- CHANGED: Removed Splash Screen
+- FIXED: #arm_freq=800 bug on Tuning Display fixed
+
+
+## Changes Version 8.5
+
+- Ubuntu arm64 support
+- UI improvements
+- Tuning Expert Mode
+- PyPiCam Go integration Github
+
+
+## Changes Version 8.0
+
+- Changed code Structure to Classes
+
+- Live Stats in System Tab
+Added IP-Address
+Added PI Model
+
+- Tuning Tab shows now current OverClocking
+
+- Links:
+Added Ubuntu
+Added Pop_OS
+Added RPI OS 64 Bit
+
+- System Tab icon changed

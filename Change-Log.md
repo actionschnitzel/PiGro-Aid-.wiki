@@ -1,3 +1,28 @@
+## Changes Version 9.0.2
+
+
+- Changed: Massiv code revision
+- Changed: Nicer Seperator Lines
+- Changed: Way cooler switch for Sensetiv Data
+- Changed: Faster programm start 
+- Changed: Less Terminal popups
+- Changed: Align shapes, spacing, and colors.
+- Changed: Smaller Logo changes
+- Changed: gpiozero modul removed from code 
+- Added: Shell Info to Dashboard
+- Added: Session Info to Dashboard
+- Added: Language Info to Dashboard
+- Added: Performance Settings Info to Dashboard
+- Added: DEB Package Counter Info to Dashboard
+- Added: Implementeted Repos to Update Tab
+- Added: Misspell check for APT installer and uninstallaler
+- Security:sudo has been replaced by pkexec 
+
+
+
+
+
+
 ## Changes Version 9.0.1
 
 

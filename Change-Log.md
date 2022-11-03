@@ -2,19 +2,19 @@
 
 
 - Changed: Massiv code revision
-- Changed: Nicer Seperator Lines
-- Changed: Way cooler switch for Sensetiv Data
-- Changed: Faster programm start 
+- Changed: Nicer seperator Lines
+- Changed: Way cooler switch for sensetive Data
+- Changed: Faster app start 
 - Changed: Less Terminal popups
 - Changed: Align shapes, spacing, and colors.
 - Changed: Smaller Logo changes
-- Changed: gpiozero modul removed from code 
+- Changed: gpiozero module removed from code 
 - Added: Shell Info to Dashboard
 - Added: Session Info to Dashboard
 - Added: Language Info to Dashboard
 - Added: Performance Settings Info to Dashboard
 - Added: DEB Package Counter Info to Dashboard
-- Added: Implementeted Repos to Update Tab
+- Added: Implemented Repos to Update Tab
 - Added: Misspell check for APT installer and uninstaller
 - Security:sudo has been replaced by pkexec 
 

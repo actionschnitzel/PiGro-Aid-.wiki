@@ -15,7 +15,7 @@
 - Added: Performance Settings Info to Dashboard
 - Added: DEB Package Counter Info to Dashboard
 - Added: Implementeted Repos to Update Tab
-- Added: Misspell check for APT installer and uninstallaler
+- Added: Misspell check for APT installer and uninstaller
 - Security:sudo has been replaced by pkexec 
 
 

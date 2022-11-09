@@ -14,7 +14,7 @@ Snap and Flatpack don't have a combo box because I haven't found a good way to e
 
 For APT, Pi-Apps, and Snap, all you have to do is enter the package name and click INSTALL.
 
-The installation command for flat packs looks like this:
+The installation command for flatpaks looks like this:
 
 **"flatpak install flathub org.mozilla.firefox"**
 

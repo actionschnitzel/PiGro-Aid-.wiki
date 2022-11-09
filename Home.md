@@ -1,22 +1,7 @@
  # ![](https://github.com/actionschnitzel/tingsandstuff/blob/main/pigro%20neu/TheLogo.png) **Welcome to the PiGro Wiki!**
 ## ![](https://github.com/actionschnitzel/tingsandstuff/blob/main/header%20X.png)
-## Index
-1. [What is Pigro](https://github.com/actionschnitzel/PiGro-Aid-/wiki/What-is-PiGro)
-2. [How to use](https://github.com/actionschnitzel/PiGro-Aid-/wiki/How-to-use)
-3. The Tabs    
-       [Start](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Start)    
-       [Updater](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Updater)    
-       [System](https://github.com/actionschnitzel/PiGro-Aid-/wiki/System)    
-       [Installer](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Installer)    
-       [Look](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Look)    
-       [Tuning](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Tuning)    
-       [Links](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Links)    
-       [Holy Grail](https://github.com/actionschnitzel/PiGro-Aid-/wiki/Holy-Grail)    
 
-4. [History](https://github.com/actionschnitzel/PiGro-Aid-/wiki/History)
-    
-5. Pig-Grow (next update)
-Piggy-Pig-Grow helps you if you got a question    
+   
 
 6. Uninstall
    cd Pigro-Aid-/scripts/

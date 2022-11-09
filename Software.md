@@ -22,7 +22,7 @@ The Fast Installer only needs:
 **"org.mozilla.firefox"**
 
 
-**Wie man Snap und Flatpak support installiert:**
+**How to install Snap and Flatpak support :**
 
 Snap:
 https://snapcraft.io/docs/installing-snap-on-raspbian

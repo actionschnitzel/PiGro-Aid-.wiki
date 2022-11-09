@@ -3,10 +3,10 @@
 
    
 
-6. Uninstall
+Uninstall
    cd Pigro-Aid-/scripts/
    sudo ./uninstall.sh    
-      ##### Note: Use this method if you cloned directly from the repository.    On pi-apps use "UNINSTALL" button.    Only PiGro and its menu entry are deleted. PiGro uses many python modules that RaspiOS / TwisterOS also uses. Otherwise errors would occur.
+
 
 ****
 

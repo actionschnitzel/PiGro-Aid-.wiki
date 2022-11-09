@@ -10,13 +10,13 @@ The combo boxes also has a search function.
 
 Snap and Flatpack don't have a combo box because I haven't found a good way to extract a list of available packs anywhere. If that's even possible.
 
-How do I use the Fast Installer?
+**How do I use the Fast Installer?**
 
-A: For APT, Pi-Apps, and Snap, all you have to do is enter the package name and click INSTALL.
+For APT, Pi-Apps, and Snap, all you have to do is enter the package name and click INSTALL.
 
 The installation command for flat packs looks like this:
 
-"flatpak install flathub org.mozilla.firefox"
+**"flatpak install flathub org.mozilla.firefox"**
 
 The Fast Installer only needs:
-"org.mozilla.firefox"
+**"org.mozilla.firefox"**

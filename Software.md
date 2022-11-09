@@ -23,3 +23,9 @@ The Fast Installer only needs:
 
 
 **Wie man Snap und Flatpak support installiert:**
+
+Snap:
+https://snapcraft.io/docs/installing-snap-on-raspbian
+
+Flatpack/Flathub:
+https://flatpak.org/setup/Raspberry%20Pi%20OS

@@ -5,7 +5,7 @@
     
      
 Every time pigro starts it searches for the current apt cache and the installed apt packages and pi apps.
-APT and Pi-Apps combo boxes where you can select and install a package.
+APT and Pi-Apps  have combo boxes where you can select and install a package.
 The combo boxes also has a search function.
 
 Snap and Flatpack don't have a combo box because I haven't found a good way to extract a list of available packs anywhere. If that's even possible.
@@ -20,3 +20,6 @@ The installation command for flat packs looks like this:
 
 The Fast Installer only needs:
 **"org.mozilla.firefox"**
+
+
+**Wie man Snap und Flatpak support installiert:**

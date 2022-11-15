@@ -24,8 +24,24 @@ The Fast Installer only needs:
 
 **How to install Snap and Flatpak support :**
 
-Snap:
+## Snap:
+```
+sudo apt update
+sudo apt install snapd
+```
+```
+sudo reboot
+```
+```
+sudo snap install core
+```
 https://snapcraft.io/docs/installing-snap-on-raspbian
 
 Flatpack/Flathub:
+```
+sudo apt install flatpak
+```
+```
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
 https://flatpak.org/setup/Raspberry%20Pi%20OS

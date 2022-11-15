@@ -1,4 +1,3 @@
-## How To
 
 <img src="https://github.com/actionschnitzel/tingsandstuff/blob/main/9/Bildschirmfoto_2022-11-09_18-17-13.png" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="700" height="500" />
     
@@ -21,6 +20,8 @@ The installation command for flatpaks looks like this:
 The Fast Installer only needs:
 **"org.mozilla.firefox"**
 
+    
+    
 
 # How to install Snap and Flatpak support :
 

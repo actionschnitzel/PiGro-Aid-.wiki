@@ -1,30 +1,30 @@
 
 ## Changes Version 23.01
 
-Added: CPU Live Utilization in %
-Added: RAM Live Utilization in %
-Added: Flatpak counter
-Added: DPKG -i + file picker
-Added: Permission selector SUDO/PKEXEC
-Added: Recommenebded Software
-Added: Gnome Software
-Added: eDuke32 install tutorial
-Added: Ferdium install tutorial
-Added: Gnome Software + Flatpak install tutorial
-Added: GZDOOM install tutorial
-Added: Space Cadet Pinball install tutorial
-Added: Warpinator install tutorial
-Added: Code improvements
-Added: App pictures in Git & More
-Added: Kill process by PID number
-Added: Flatpak install/uninstall Combo/Search-Box
-Added: Pi-App install/uninstall Combo/Search-Box
-Added: Pigro Update Checker for Script/Pi-Apps Install
-Changed: Embedded Terminal is xterm, extern terminal-popups
-is default terminal
-Changed: Version number change (YEAR.REALSE OF THE YEAR/ 23.01)
-Changed: Better theme consistency
-Changed: Transparency disabled due to code conflicts
+* Added: CPU Live Utilization in %
+* Added: RAM Live Utilization in %
+* Added: Flatpak counter
+* Added: DPKG -i + file picker
+* Added: Permission selector SUDO/PKEXEC
+* Added: Recommenebded Software
+* Added: Gnome Software
+* Added: eDuke32 install tutorial
+* Added: Ferdium install tutorial
+* Added: Gnome Software + Flatpak install tutorial
+* Added: GZDOOM install tutorial
+* Added: Space Cadet Pinball install tutorial
+* Added: Warpinator install tutorial
+* Added: Code improvements
+* Added: App pictures in Git & More
+* Added: Kill process by PID number
+* Added: Flatpak install/uninstall Combo/Search-Box
+* Added: Pi-App install/uninstall Combo/Search-Box
+* Added: Pigro Update Checker for Script/Pi-Apps Install
+* Changed: Embedded Terminal is xterm, extern terminal-popups
+* is default terminal
+* Changed: Version number change (YEAR.REALSE OF THE YEAR/ 23.01)
+* Changed: Better theme consistency
+* Changed: Transparency disabled due to code conflicts
 
 
 ## Changes Version 9.0.2

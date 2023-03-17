@@ -7,6 +7,7 @@
 - [ ] APT software plugin will contain app icons and screenshots
 - [ ] PiGro will be available as DEBIAN Package
 - [ ] DEBIAN Package version will be installed to "/opt/"
+- [ ] ttk.Scrollbar in Software lists
 - [ ] More content in Git & More Tab
 - [ ] Snap support will be removed as it doesn't have a satisfactory API to plug into PiGro.
       Flatpak is far superior and equal in app selection.

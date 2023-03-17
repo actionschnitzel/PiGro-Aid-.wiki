@@ -1,4 +1,4 @@
-# Road To PiGro 23.02 (Release: June '23)
+
 
 - [ ] Window size to maximized
 - [ ] Pi-Apps software plugin will contain app icons and screenshots

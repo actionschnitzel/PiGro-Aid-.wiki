@@ -13,10 +13,15 @@
       Flatpak is far superior and equal in app selection.
 
 
-
-# Icons & Screenshots for Pi-Apps / APT / Flatpak in the Software Tab
-<img src="https://raw.githubusercontent.com/actionschnitzel/tingsandstuff/main/software1.png" data-canonical-src="https://raw.githubusercontent.com/actionschnitzel/tingsandstuff/main/software1.png" width="800" height="500" />
-
-<img src="https://raw.githubusercontent.com/actionschnitzel/tingsandstuff/main/software2.png" data-canonical-src="https://raw.githubusercontent.com/actionschnitzel/tingsandstuff/main/software2.png" width="800" height="500" />
-
-<img src="https://raw.githubusercontent.com/actionschnitzel/tingsandstuff/main/software3.png" data-canonical-src="https://raw.githubusercontent.com/actionschnitzel/tingsandstuff/main/software3.png" width="800" height="500" />
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Dash.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Sys.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Up.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Look.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Soft-APT.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Soft-PiApps.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Soft-Flat.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Soft-Click.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Nice.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Task.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/Back.png?raw=true)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/23_02/lins.png?raw=true)

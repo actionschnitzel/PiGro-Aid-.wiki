@@ -1,3 +1,22 @@
+## Changes Version 23.02
+- Improved: Theme & Nav Bar Icons
+- Improved: Full Ubuntu Support
+- Improved: Ubuntu + XFCE4 Support
+- Improved: Full DietPi Suppert(Check README.md!)
+- Changed: Seperate Frame for CPU, Temp, RAM and HDD usage
+- Added: Diagnostics & Recommanded Software to RPI Settings
+- Changed: Source.List is displayed in Treeview
+- Added: "Show Upgradeble" Button in Update
+- Changed: Autostarts are displayed in a Treeview
+- Added: Lots of scrollbars to scrollable content
+- Added: Icons, Screenshots & Discriptions for APT, Pi-Apps & Flatpak in SOFTWARE
+- Added: Brave Browser install script to Nice 2 Have
+- PiGro is available als .DEB file this variant will be installed in /opt/
+- NEW!: Actionschnitzel APT Repo(Check README.md!)
+- Changed: Code impovements, simplifications & and removed redundencies + Bug-Fixes
+- Changed: Window size to 1500x900
+- Removed: Snap Plug-In 
+
 
 ## Changes Version 23.01
 

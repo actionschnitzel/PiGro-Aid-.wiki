@@ -1,3 +1,11 @@
+## Changes Version 23.04
+- No Flathub screenshot fixed with a more permanent solution
+- Spelling errors have been ironed out
+
+## Changes Version 23.03
+- No Flathub screenshot fixed
+
+
 ## Changes Version 23.02
 - Improved: Theme & Nav Bar Icons
 - Improved: Full Ubuntu Support

@@ -1,4 +1,4 @@
-## ![](https://github.com/actionschnitzel/tingsandstuff/blob/main/header%20X.png)
+![](https://github.com/actionschnitzel/tingsandstuff/blob/main/header%20X.png?raw=true)
     
     
 

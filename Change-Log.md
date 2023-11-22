@@ -1,9 +1,11 @@
 ## Changes Version (BETA)24.0
-**File Structure**
+
 - All classes in `main.py` have been moved to logical modules. Further refinement is planned for the future.
 - Added support for Raspberry Pi OS Bookworm.
 - Added support for Raspberry Pi 5.
 - Improved support for Ubuntu.
+- MX Linux Support Support
+- Supported DEs: PIXEL, XFCE, GNOME, MATE, KDE
 
 **GUI**
 - Added Light/Dark-Mode depending on your theme.

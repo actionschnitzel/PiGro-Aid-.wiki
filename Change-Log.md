@@ -6,6 +6,7 @@
 - Improved support for Ubuntu.
 - MX Linux Support Support
 - Supported DEs: PIXEL, XFCE, GNOME, MATE, KDE
+- Added: /bin/pigro
 
 **GUI**
 - Added Light/Dark-Mode depending on your theme.

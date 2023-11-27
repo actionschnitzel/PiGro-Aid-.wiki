@@ -4,7 +4,8 @@
 - Added support for Raspberry Pi OS Bookworm.
 - Added support for Raspberry Pi 5.
 - Improved support for Ubuntu.
-- MX Linux Support Support
+- MX Linux Support
+- Rhino Linux Support
 - Supported DEs: PIXEL, XFCE, GNOME, MATE, KDE
 - Added: /bin/pigro    
     
@@ -45,6 +46,7 @@
 - Added New Theme Tool (works on Ubuntu).
 - Added Papirus Installer and Color Changer.
 - Added Wallpaper Gallery and Chooser.
+- Xfce4 Support
 
 **Autostart**
 - Flushed All.

@@ -6,7 +6,9 @@
 - Improved support for Ubuntu.
 - MX Linux Support Support
 - Supported DEs: PIXEL, XFCE, GNOME, MATE, KDE
-- Added: /bin/pigro
+- Added: /bin/pigro    
+    
+:no_entry_sign: Changing the  de/wm theme is disabled on PiOS / not possible without breaking the wm/de
 
 **GUI**
 - Added Light/Dark-Mode depending on your theme.
@@ -40,7 +42,7 @@
 
 **Look & Feel**
 - Flushed all.
-- Added New Theme Tool (works on Ubuntu, PiOS-PIXEL).
+- Added New Theme Tool (works on Ubuntu).
 - Added Papirus Installer and Color Changer.
 - Added Wallpaper Gallery and Chooser.
 

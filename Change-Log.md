@@ -61,6 +61,7 @@
 - Removed One-Click-Tab.
 - Added APT Queue install.
 - Info-Frame expands on search.
+- Software Listbox-Select > SingleClick
 
 **Tuning**
 - If buttons don't match OS or Pi-Model, they are not clickable.

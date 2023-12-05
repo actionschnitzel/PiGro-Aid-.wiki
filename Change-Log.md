@@ -62,6 +62,7 @@
 - Added APT Queue install.
 - Info-Frame expands on search.
 - Software Listbox-Select > SingleClick
+- Improved startup time due to new flatpak_cache_file
 
 **Tuning**
 - If buttons don't match OS or Pi-Model, they are not clickable.

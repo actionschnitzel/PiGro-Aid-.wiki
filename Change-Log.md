@@ -63,6 +63,7 @@
 - Info-Frame expands on search.
 - Software Listbox-Select > SingleClick
 - Improved startup time due to new flatpak_cache_file
+- Removed libs from Flatpak-List
 
 **Tuning**
 - If buttons don't match OS or Pi-Model, they are not clickable.

@@ -59,12 +59,12 @@ The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say
 - Slight redesign.
 
 **Software**
-- Removed One-Click-Tab.
 - Added APT Queue install.
 - Info-Frame expands on search.
 - Software Listbox-Select > SingleClick
 - Improved startup time due to new flatpak_cache_file
 - Removed libs from Flatpak-List
+- New Installer-GUI
 
 **Tuning**
 - If buttons don't match OS or Pi-Model, they are not clickable.

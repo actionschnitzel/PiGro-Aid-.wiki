@@ -11,7 +11,6 @@ The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say
 - Supported DEs: PIXEL, XFCE, GNOME, MATE, KDE
 - Added: /bin/pigro    
     
-:no_entry_sign: Changing the  de/wm theme is disabled on PiOS / not possible without breaking the wm/de
 
 **GUI**
 - Added Light/Dark-Mode depending on your theme.

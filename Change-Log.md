@@ -1,5 +1,7 @@
 ## Changes Version (BETA)24.0
 
+The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say the least. Unfortunately, this also affects PiGro's performance.
+
 - All classes in `main.py` have been moved to logical modules. Further refinement is planned for the future.
 - Added support for Raspberry Pi OS Bookworm.
 - Added support for Raspberry Pi 5.

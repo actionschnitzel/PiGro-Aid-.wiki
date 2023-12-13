@@ -9,7 +9,7 @@ The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say
 - MX Linux Support
 - Rhino Linux Support
 - Supported DEs: PIXEL, XFCE, GNOME, MATE, KDE
-- Added: /bin/pigro    
+- Added: /bin/pigro-jci    
     
 
 **GUI**

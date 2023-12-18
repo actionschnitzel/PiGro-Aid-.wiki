@@ -1,6 +1,6 @@
 # Changes Version 24.01 rc2
 
-## General Changes
+#### General Changes
 - Moved all classes in `main.py` to logical modules with plans for further refinement in the future.
 - Added support for Raspberry Pi OS Bookworm.
 - Added support for Raspberry Pi 5.
@@ -10,8 +10,9 @@
 - Supported Desktop Environments: PIXEL, XFCE, GNOME, MATE, KDE.
 - Added `/bin/pigro-jci`.
 - Implemented JSON and DICTS.
+- New Logo (It resisted being simplified and became more complex on purpose)
 
-## GUI
+#### GUI
 - Added Light/Dark-Mode based on the system theme.
 - Removed PiGro-Themes.
 - Removed Sudoless-Option (pkexec only).
@@ -20,13 +21,13 @@
 - Increased focus on gsettings.
 - Added more ToolTips.
 
-## Dash
+#### Dash
 - Introduced a new Dashboard.
 - Added Window-Manager (wmctrl).
 - Removed `config.txt` (redundant).
 - Added Distro-Logo (Ubuntu/Debian/PiOS) with more to come.
 
-## Update
+#### Update
 - Moved Source-List to its own Tab.
 - Changed arrangement to vertical left to right.
 - Added Fix Missing.
@@ -37,12 +38,12 @@
 - Added Flatpak remove unused.
 - Added Snap update.
 
-## System
+#### System
 - Merged: Ubuntu-Sys-Tab and PiOS.Sys-Tab.
 - Removed upgrade Kernel Button.
 - Removed Xfce4 Autostart Button.
 
-## Look & Feel
+#### Look & Feel
 - Flushed all.
 - Added New Theme Tool (works on Ubuntu).
 - Added Papirus Installer and Color Changer.
@@ -51,15 +52,15 @@
 - Added lxde-pi Support.
 - Added lxde-pi-wayland Support.
 
-## Autostart
+#### Autostart
 - Flushed All.
 - Rewritten UI.
 - Fixed Flatpak autostart errors.
 
-## Tasks
+#### Tasks
 - No new features, slight redesign.
 
-## Software
+#### Software
 - Info-Frame expands on search.
 - Software Listbox-Select > SingleClick.
 - Improved startup time due to new flatpak_cache_file.
@@ -67,7 +68,7 @@
 - Introduced new Installer-GUI.
 - Custom Widgets.
 
-## Tuning
+#### Tuning
 - Non-matching buttons with OS or Pi-Model are now non-clickable.
 - Added `over_voltage_delta` Option.
 - Added More Ram.

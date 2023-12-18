@@ -15,7 +15,6 @@
 #### GUI
 - Added Light/Dark-Mode based on the system theme.
 - Removed PiGro-Themes.
-- Removed Sudoless-Option (pkexec only).
 - Adjusted geometry to 1200x900 (smaller).
 - Reduced font size to 11 (from 12).
 - Increased focus on gsettings.

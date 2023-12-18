@@ -1,89 +1,90 @@
-## Changes Version (BETA)24.0
+# Changes Version 24.01 rc2
 
-The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say the least. Unfortunately, this also affects PiGro's performance.
-
-- All classes in `main.py` have been moved to logical modules. Further refinement is planned for the future.
+## General Changes
+- Moved all classes in `main.py` to logical modules with plans for further refinement in the future.
 - Added support for Raspberry Pi OS Bookworm.
 - Added support for Raspberry Pi 5.
 - Improved support for Ubuntu.
-- MX Linux Support
-- Rhino Linux Support
-- Supported DEs: PIXEL, XFCE, GNOME, MATE, KDE
-- Added: /bin/pigro-jci    
-    
+- Added support for MX Linux.
+- Added support for Rhino Linux.
+- Supported Desktop Environments: PIXEL, XFCE, GNOME, MATE, KDE.
+- Added `/bin/pigro-jci`.
+- Implemented JSON and DICTS.
 
-**GUI**
-- Added Light/Dark-Mode depending on your theme.
+## GUI
+- Added Light/Dark-Mode based on the system theme.
 - Removed PiGro-Themes.
 - Removed Sudoless-Option (pkexec only).
-- Geometry set to 1200x900 (smaller).
-- Font-Size 11 (was 12).
-- Focus on gsettings.
+- Adjusted geometry to 1200x900 (smaller).
+- Reduced font size to 11 (from 12).
+- Increased focus on gsettings.
+- Added more ToolTips.
 
-**Dash**
-- New Dashboard.
+## Dash
+- Introduced a new Dashboard.
 - Added Window-Manager (wmctrl).
-- Removed config.txt (redundant).
+- Removed `config.txt` (redundant).
 - Added Distro-Logo (Ubuntu/Debian/PiOS) with more to come.
 
-**Update**
-- Source-List moved to its own Tab.
-- Arrangement: Vertical left to right.
+## Update
+- Moved Source-List to its own Tab.
+- Changed arrangement to vertical left to right.
 - Added Fix Missing.
 - Added Fix Broken.
-- Removed dpki -i Button.
+- Removed `dpki -i` Button.
 - Added Install Local .DEB Button with File-Dialog + Gdebi.
 - Added Nala support (update, upgrade, fetch).
 - Added Flatpak remove unused.
 - Added Snap update.
 
-**System**
+## System
 - Merged: Ubuntu-Sys-Tab and PiOS.Sys-Tab.
 - Removed upgrade Kernel Button.
 - Removed Xfce4 Autostart Button.
 
-**Look & Feel**
+## Look & Feel
 - Flushed all.
 - Added New Theme Tool (works on Ubuntu).
 - Added Papirus Installer and Color Changer.
 - Added Wallpaper Gallery and Chooser.
-- Xfce4 Support
+- Added Xfce4 Support.
+- Added lxde-pi Support.
+- Added lxde-pi-wayland Support.
 
-**Autostart**
+## Autostart
 - Flushed All.
 - Rewritten UI.
 - Fixed Flatpak autostart errors.
 
-**Tasks**
-- Nothing new.
-- Slight redesign.
+## Tasks
+- No new features, slight redesign.
 
-**Software**
-- Added APT Queue install.
+## Software
 - Info-Frame expands on search.
-- Software Listbox-Select > SingleClick
-- Improved startup time due to new flatpak_cache_file
-- Removed libs from Flatpak-List
-- New Installer-GUI
+- Software Listbox-Select > SingleClick.
+- Improved startup time due to new flatpak_cache_file.
+- Removed libs from Flatpak-List.
+- Introduced new Installer-GUI.
+- Custom Widgets.
 
-**Tuning**
-- If buttons don't match OS or Pi-Model, they are not clickable.
-- Added over_voltage_delta Option.
-- Added Swap Resizer.
+## Tuning
+- Non-matching buttons with OS or Pi-Model are now non-clickable.
+- Added `over_voltage_delta` Option.
+- Added More Ram.
 - Added Preload Installer.
 
 
 
 
-## Changes Version 23.04
+# Changes Version 23.04
 - No Flathub screenshot fixed with a more permanent solution
 - Spelling errors have been ironed out
 
-## Changes Version 23.03
+# Changes Version 23.03
 - No Flathub screenshot fixed
 
 
-## Changes Version 23.02
+# Changes Version 23.02
 - Improved: Theme & Nav Bar Icons
 - Improved: Full Ubuntu Support
 - Improved: Ubuntu + XFCE4 Support
@@ -103,7 +104,7 @@ The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say
 - Removed: Snap Plug-In 
 
 
-## Changes Version 23.01
+# Changes Version 23.01
 
 * Added: CPU Live Utilization in %
 * Added: RAM Live Utilization in %
@@ -131,7 +132,7 @@ The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say
 * Changed: Transparency disabled due to code conflicts
 
 
-## Changes Version 9.0.2
+# Changes Version 9.0.2
 
 
 - Changed: Massiv code revision
@@ -156,7 +157,7 @@ The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say
 
 
 
-## Changes Version 9.0.1
+# Changes Version 9.0.1
 
 
 - Fixed compiz & Gnome-pie installer
@@ -164,7 +165,7 @@ The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say
 - Link Tab code improvement
 
 
-## Changes Version 9.0
+# Changes Version 9.0
 
 
 #### Theming:
@@ -204,20 +205,20 @@ The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say
 - Backgrounds, Pi-Cam Tab
 
 
-## Changes Version 8.5.3
+# Changes Version 8.5.3
 
 - Cancel button on APT Fast Installer
 - Throbber color >#333333
 - ADDED: linuxcommandlibrary.com to LINKS
 
 
-## Changes Version 8.5.2
+# Changes Version 8.5.2
 
 - Added: Process Viewer / Killer
 - Changed: Slight design changes
 
 
-## Changes Version 8.5.1
+# Changes Version 8.5.1
 
 - ADDED: More [ask: yes/no/cancel popups] for critikal options
 - ADDED: Disk space usage on Welcome tab
@@ -229,7 +230,7 @@ The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say
 - FIXED: #arm_freq=800 bug on Tuning Display fixed
 
 
-## Changes Version 8.5
+# Changes Version 8.5
 
 - Ubuntu arm64 support
 - UI improvements
@@ -237,7 +238,7 @@ The overall performance of PiOS Bookworm under Wayland on the Pi4 is poor to say
 - PyPiCam Go integration Github
 
 
-## Changes Version 8.0
+# Changes Version 8.0
 
 - Changed code Structure to Classes
 

@@ -10,7 +10,7 @@
 - Supported Desktop Environments: PIXEL, XFCE, GNOME, MATE, KDE.
 - Added `/bin/pigro-jci`.
 - Implemented JSON and DICTS.
-- New Logo (It resisted being simplified and became more complex on purpose)
+- New Logo (It resisted being simplified and became even more complex on purpose)
 
 #### GUI
 - Added Light/Dark-Mode based on the system theme.

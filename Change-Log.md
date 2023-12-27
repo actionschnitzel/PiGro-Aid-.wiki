@@ -1,4 +1,4 @@
-# Changes Version 24.01 rc2
+# Changes Version 24.01
 
 #### General Changes
 - Moved all classes in `main.py` to logical modules with plans for further refinement in the future.

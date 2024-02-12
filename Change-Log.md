@@ -1,3 +1,7 @@
+# Changes Version 24.02
+HotFix:
+Bookworm > config.txt was moved to /boot/firmware/
+
 # Changes Version 24.01
 
 #### General Changes

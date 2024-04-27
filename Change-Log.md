@@ -1,3 +1,10 @@
+# Changes Version 24.03
+- Changed: Flatpak-Meta-Data now via `appstream`
+- Add `-y` to all `Update Options` 
+- Removed `PiKiss` from `Quick Install` (Pi-Apps) 
+- Check if `lxde-pi `config exsists (PiGro did not start on `x11`)
+- Tested PiGro on Ubuntu 24.04
+
 # Changes Version 24.02
 HotFix:
 - Bookworm > config.txt was moved to /boot/firmware/

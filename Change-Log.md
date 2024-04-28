@@ -1,3 +1,6 @@
+# Changes Version 24.04
+- HotFix: No Description in Software/Pi-Apps
+
 # Changes Version 24.03
 - Changed: Flatpak-Meta-Data now via `appstream`
 - Add `-y` to all `Update Options` 
